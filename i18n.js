@@ -1,7 +1,7 @@
 const translations={
  es:{
-  "monitor.soundOn":"Activar sonido","monitor.soundOff":"Silenciar","web.hint":"Pasa el ratón para recorrerla","video.playSound":"Reproducir con sonido","social.sound":"Ver completo con sonido","cursor.pick":"Ver en el monitor","cursor.sound":"Con sonido",
-  "nav.inicio":"Inicio","nav.servicios":"Servicios","hero.play":"Ver trabajos","social.stat":"+3,8 M","social.statSub":"visualizaciones y +4.400 seguidores en 10 días","social.stat2":"+70.000","social.statSub2":"visualizaciones y +500 seguidores","social.pick":"Elige una cámara","canales.title":"Canales","social.viewsMore":"Más de {n} visualizaciones","social.views15":"1,5 millones de visualizaciones","social.views11":"Más de 1 millón de visualizaciones","canales.flop.desc":"Reels animados en 3D, dos de ellos con más de un millón de visualizaciones","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO y AEO","svc2.tools":"Grabación, edición, color y postproducción","svc3.tools":"Reels, miniaturas, logos y posts","svc4.tools":"Estrategia, publicación y optimización",
+  "monitor.soundOn":"Activar sonido","monitor.soundOff":"Silenciar","web.hint":"Pasa el ratón para recorrerla","web.hintTouch":"Desliza para recorrerla","video.playSound":"Reproducir con sonido","social.sound":"Ver completo con sonido","cursor.pick":"Ver en el monitor","cursor.sound":"Con sonido",
+  "nav.inicio":"Inicio","nav.servicios":"Servicios","hero.play":"Ver trabajos","social.stat":"+8 M","social.statSub":"visualizaciones y +7.000 seguidores en el primer mes","social.stat2":"+70.000","social.statSub2":"visualizaciones y +500 seguidores","social.pick":"Elige una cámara","canales.title":"Canales","social.viewsMore":"Más de {n} visualizaciones","social.views15":"1,5 millones de visualizaciones","social.views11":"Más de 1 millón de visualizaciones","canales.flop.desc":"Reels animados en 3D, dos de ellos con más de un millón de visualizaciones","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO y AEO","svc2.tools":"Grabación, edición, color y postproducción","svc3.tools":"Reels, miniaturas, logos y posts","svc4.tools":"Estrategia, publicación y optimización",
   "intro.skip":"Pulsa para saltar",
   "nav.web":"Webs","nav.video":"Videoclips","nav.social":"Contenido","nav.canales":"Canales","nav.contacto":"Contacto",
   "hero.eyebrow":"Kevin Almeida, Castellón","hero.h1_line1":"Hola, soy Kevin.","hero.h1_line2":"Creo, desarrollo y edito.",
@@ -13,7 +13,7 @@ const translations={
   "web.label":"Pista de vídeo 1","web.h2":"Webs","web.desc":"Desarrollo desde cero, optimización y proyectos que funcionan.",
   "web.clip":"Clip","web.cta":"Visitar web ↗",
   "web.sampayo.desc":"Desarrollo desde cero con SEO, GEO y AEO","web.cultiva.desc":"Optimización de la web y la tienda online","web.demo.desc":"Demo funcional desarrollada desde cero",
-  "video.label":"Pista de vídeo 2","video.h2":"Videoclips","video.desc":"Más de 10 videoclips. Grabación, edición, color y postproducción.",
+  "video.label":"Pista de vídeo 2","video.h2":"Videoclips","video.desc":"Más de 25 videoclips. Grabación, edición, color y postproducción.",
   "video.source":"Origen","video.local":"Producción propia","video.play":"Reproducir","video.yt":"Ver en YouTube ↗",
   "video.retrato.title":"Retrato","video.concierto.title":"Recap del concierto",
   "social.label":"Pista de vídeo 3","social.h2":"Contenido","social.desc":"Grabación, edición y planificación de contenido para Instagram.",
@@ -42,8 +42,8 @@ const translations={
   "meta.ogDescription":"Desarrollo web, producción audiovisual y creación de contenido. Proyectos reales de principio a fin."
  },
  en:{
-  "monitor.soundOn":"Turn sound on","monitor.soundOff":"Mute","web.hint":"Hover to scroll through it","video.playSound":"Play with sound","social.sound":"Watch in full with sound","cursor.pick":"Show in monitor","cursor.sound":"With sound",
-  "nav.inicio":"Home","nav.servicios":"Services","hero.play":"See my work","social.stat":"+3.8M","social.statSub":"views and 4,400+ followers in 10 days","social.stat2":"+70,000","social.statSub2":"views and 500+ followers","social.pick":"Pick a camera","canales.title":"Channels","social.viewsMore":"Over {n} views","social.views15":"1.5 million views","social.views11":"Over 1 million views","canales.flop.desc":"Animated 3D reels, two of them with over a million views","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO and AEO","svc2.tools":"Filming, editing, color and post-production","svc3.tools":"Reels, thumbnails, logos and posts","svc4.tools":"Strategy, publishing and optimization",
+  "monitor.soundOn":"Turn sound on","monitor.soundOff":"Mute","web.hint":"Hover to scroll through it","web.hintTouch":"Swipe to scroll through it","video.playSound":"Play with sound","social.sound":"Watch in full with sound","cursor.pick":"Show in monitor","cursor.sound":"With sound",
+  "nav.inicio":"Home","nav.servicios":"Services","hero.play":"See my work","social.stat":"+8M","social.statSub":"views and 7,000+ followers in the first month","social.stat2":"+70,000","social.statSub2":"views and 500+ followers","social.pick":"Pick a camera","canales.title":"Channels","social.viewsMore":"Over {n} views","social.views15":"1.5 million views","social.views11":"Over 1 million views","canales.flop.desc":"Animated 3D reels, two of them with over a million views","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO and AEO","svc2.tools":"Filming, editing, color and post-production","svc3.tools":"Reels, thumbnails, logos and posts","svc4.tools":"Strategy, publishing and optimization",
   "intro.skip":"Click to skip",
   "nav.web":"Websites","nav.video":"Music videos","nav.social":"Content","nav.canales":"Channels","nav.contacto":"Contact",
   "hero.eyebrow":"Kevin Almeida, Castellón","hero.h1_line1":"Hi, I'm Kevin.","hero.h1_line2":"I create, build and edit.",
@@ -55,7 +55,7 @@ const translations={
   "web.label":"Video track 1","web.h2":"Websites","web.desc":"Built from scratch, optimized, and made to work.",
   "web.clip":"Clip","web.cta":"Visit site ↗",
   "web.sampayo.desc":"Built from scratch with SEO, GEO and AEO","web.cultiva.desc":"Website and online store optimization","web.demo.desc":"Working demo built from scratch",
-  "video.label":"Video track 2","video.h2":"Music videos","video.desc":"More than 10 music videos. Filming, editing, color and post-production.",
+  "video.label":"Video track 2","video.h2":"Music videos","video.desc":"More than 25 music videos. Filming, editing, color and post-production.",
   "video.source":"Source","video.local":"Original production","video.play":"Play","video.yt":"Watch on YouTube ↗",
   "video.retrato.title":"Portrait","video.concierto.title":"Concert recap",
   "social.label":"Video track 3","social.h2":"Content","social.desc":"Filming, editing and content planning for Instagram.",
@@ -84,8 +84,8 @@ const translations={
   "meta.ogDescription":"Web development, video production and content creation. Real projects from start to finish."
  },
  fr:{
-  "monitor.soundOn":"Activer le son","monitor.soundOff":"Couper le son","web.hint":"Survolez pour la parcourir","video.playSound":"Lire avec le son","social.sound":"Voir en entier avec le son","cursor.pick":"Voir sur le moniteur","cursor.sound":"Avec le son",
-  "nav.inicio":"Accueil","nav.servicios":"Services","hero.play":"Voir mon travail","social.stat":"+3,8 M","social.statSub":"de vues et +4 400 abonnés en 10 jours","social.stat2":"+70 000","social.statSub2":"vues et +500 abonnés","social.pick":"Choisissez une caméra","canales.title":"Chaînes","social.viewsMore":"Plus de {n} vues","social.views15":"1,5 million de vues","social.views11":"Plus d'1 million de vues","canales.flop.desc":"Reels animés en 3D, dont deux à plus d'un million de vues","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO et AEO","svc2.tools":"Tournage, montage, étalonnage et postproduction","svc3.tools":"Reels, miniatures, logos et posts","svc4.tools":"Stratégie, publication et optimisation",
+  "monitor.soundOn":"Activer le son","monitor.soundOff":"Couper le son","web.hint":"Survolez pour la parcourir","web.hintTouch":"Faites glisser pour la parcourir","video.playSound":"Lire avec le son","social.sound":"Voir en entier avec le son","cursor.pick":"Voir sur le moniteur","cursor.sound":"Avec le son",
+  "nav.inicio":"Accueil","nav.servicios":"Services","hero.play":"Voir mon travail","social.stat":"+8 M","social.statSub":"de vues et +7 000 abonnés le premier mois","social.stat2":"+70 000","social.statSub2":"vues et +500 abonnés","social.pick":"Choisissez une caméra","canales.title":"Chaînes","social.viewsMore":"Plus de {n} vues","social.views15":"1,5 million de vues","social.views11":"Plus d'1 million de vues","canales.flop.desc":"Reels animés en 3D, dont deux à plus d'un million de vues","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO et AEO","svc2.tools":"Tournage, montage, étalonnage et postproduction","svc3.tools":"Reels, miniatures, logos et posts","svc4.tools":"Stratégie, publication et optimisation",
   "intro.skip":"Cliquez pour passer",
   "nav.web":"Sites web","nav.video":"Clips","nav.social":"Contenu","nav.canales":"Chaînes","nav.contacto":"Contact",
   "hero.eyebrow":"Kevin Almeida, Castellón","hero.h1_line1":"Bonjour, je suis Kevin.","hero.h1_line2":"Je crée, développe et monte.",
@@ -97,7 +97,7 @@ const translations={
   "web.label":"Piste vidéo 1","web.h2":"Sites web","web.desc":"Développement sur mesure, optimisation et projets qui fonctionnent.",
   "web.clip":"Clip","web.cta":"Voir le site ↗",
   "web.sampayo.desc":"Développement sur mesure avec SEO, GEO et AEO","web.cultiva.desc":"Optimisation du site et de la boutique en ligne","web.demo.desc":"Démo fonctionnelle développée à partir de zéro",
-  "video.label":"Piste vidéo 2","video.h2":"Clips","video.desc":"Plus de 10 clips. Tournage, montage, étalonnage et postproduction.",
+  "video.label":"Piste vidéo 2","video.h2":"Clips","video.desc":"Plus de 25 clips. Tournage, montage, étalonnage et postproduction.",
   "video.source":"Source","video.local":"Production propre","video.play":"Lecture","video.yt":"Voir sur YouTube ↗",
   "video.retrato.title":"Portrait","video.concierto.title":"Récap du concert",
   "social.label":"Piste vidéo 3","social.h2":"Contenu","social.desc":"Tournage, montage et planification de contenu pour Instagram.",
@@ -126,8 +126,8 @@ const translations={
   "meta.ogDescription":"Développement web, production audiovisuelle et création de contenu. Des projets réels du début à la fin."
  },
  ca:{
-  "monitor.soundOn":"Activar el so","monitor.soundOff":"Silenciar","web.hint":"Passa el ratolí per recórrer-la","video.playSound":"Reproduir amb so","social.sound":"Veure sencer amb so","cursor.pick":"Veure al monitor","cursor.sound":"Amb so",
-  "nav.inicio":"Inici","nav.servicios":"Serveis","hero.play":"Veure treballs","social.stat":"+3,8 M","social.statSub":"visualitzacions i +4.400 seguidors en 10 dies","social.stat2":"+70.000","social.statSub2":"visualitzacions i +500 seguidors","social.pick":"Tria una càmera","canales.title":"Canals","social.viewsMore":"Més de {n} visualitzacions","social.views15":"1,5 milions de visualitzacions","social.views11":"Més d'1 milió de visualitzacions","canales.flop.desc":"Reels animats en 3D, dos d'ells amb més d'un milió de visualitzacions","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO i AEO","svc2.tools":"Gravació, edició, color i postproducció","svc3.tools":"Reels, miniatures, logos i posts","svc4.tools":"Estratègia, publicació i optimització",
+  "monitor.soundOn":"Activar el so","monitor.soundOff":"Silenciar","web.hint":"Passa el ratolí per recórrer-la","web.hintTouch":"Llisca per recórrer-la","video.playSound":"Reproduir amb so","social.sound":"Veure sencer amb so","cursor.pick":"Veure al monitor","cursor.sound":"Amb so",
+  "nav.inicio":"Inici","nav.servicios":"Serveis","hero.play":"Veure treballs","social.stat":"+8 M","social.statSub":"visualitzacions i +7.000 seguidors el primer mes","social.stat2":"+70.000","social.statSub2":"visualitzacions i +500 seguidors","social.pick":"Tria una càmera","canales.title":"Canals","social.viewsMore":"Més de {n} visualitzacions","social.views15":"1,5 milions de visualitzacions","social.views11":"Més d'1 milió de visualitzacions","canales.flop.desc":"Reels animats en 3D, dos d'ells amb més d'un milió de visualitzacions","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO i AEO","svc2.tools":"Gravació, edició, color i postproducció","svc3.tools":"Reels, miniatures, logos i posts","svc4.tools":"Estratègia, publicació i optimització",
   "intro.skip":"Prem per saltar",
   "nav.web":"Webs","nav.video":"Videoclips","nav.social":"Contingut","nav.canales":"Canals","nav.contacto":"Contacte",
   "hero.eyebrow":"Kevin Almeida, Castelló","hero.h1_line1":"Hola, soc Kevin.","hero.h1_line2":"Creo, desenvolupe i edite.",
@@ -139,7 +139,7 @@ const translations={
   "web.label":"Pista de vídeo 1","web.h2":"Webs","web.desc":"Desenvolupament des de zero, optimització i projectes que funcionen.",
   "web.clip":"Clip","web.cta":"Visitar web ↗",
   "web.sampayo.desc":"Desenvolupament des de zero amb SEO, GEO i AEO","web.cultiva.desc":"Optimització de la web i la botiga en línia","web.demo.desc":"Demo funcional desenvolupada des de zero",
-  "video.label":"Pista de vídeo 2","video.h2":"Videoclips","video.desc":"Més de 10 videoclips. Gravació, edició, color i postproducció.",
+  "video.label":"Pista de vídeo 2","video.h2":"Videoclips","video.desc":"Més de 25 videoclips. Gravació, edició, color i postproducció.",
   "video.source":"Origen","video.local":"Producció pròpia","video.play":"Reproduir","video.yt":"Veure a YouTube ↗",
   "video.retrato.title":"Retrat","video.concierto.title":"Resum del concert",
   "social.label":"Pista de vídeo 3","social.h2":"Contingut","social.desc":"Gravació, edició i planificació de contingut per a Instagram.",
@@ -168,8 +168,8 @@ const translations={
   "meta.ogDescription":"Desenvolupament web, producció audiovisual i creació de contingut. Projectes reals de principi a fi."
  },
  de:{
-  "monitor.soundOn":"Ton einschalten","monitor.soundOff":"Stumm","web.hint":"Zum Durchscrollen mit der Maus darüberfahren","video.playSound":"Mit Ton abspielen","social.sound":"Komplett mit Ton ansehen","cursor.pick":"Im Monitor zeigen","cursor.sound":"Mit Ton",
-  "nav.inicio":"Start","nav.servicios":"Leistungen","hero.play":"Arbeiten ansehen","social.stat":"+3,8 Mio.","social.statSub":"Aufrufe und über 4.400 Follower in 10 Tagen","social.stat2":"+70.000","social.statSub2":"Aufrufe und über 500 Follower","social.pick":"Kamera wählen","canales.title":"Kanäle","social.viewsMore":"Über {n} Aufrufe","social.views15":"1,5 Millionen Aufrufe","social.views11":"Über 1 Million Aufrufe","canales.flop.desc":"Animierte 3D-Reels, zwei davon mit über einer Million Aufrufen","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO und AEO","svc2.tools":"Dreh, Schnitt, Color Grading und Postproduktion","svc3.tools":"Reels, Thumbnails, Logos und Posts","svc4.tools":"Strategie, Veröffentlichung und Optimierung",
+  "monitor.soundOn":"Ton einschalten","monitor.soundOff":"Stumm","web.hint":"Zum Durchscrollen mit der Maus darüberfahren","web.hintTouch":"Zum Durchscrollen wischen","video.playSound":"Mit Ton abspielen","social.sound":"Komplett mit Ton ansehen","cursor.pick":"Im Monitor zeigen","cursor.sound":"Mit Ton",
+  "nav.inicio":"Start","nav.servicios":"Leistungen","hero.play":"Arbeiten ansehen","social.stat":"+8 Mio.","social.statSub":"Aufrufe und über 7.000 Follower im ersten Monat","social.stat2":"+70.000","social.statSub2":"Aufrufe und über 500 Follower","social.pick":"Kamera wählen","canales.title":"Kanäle","social.viewsMore":"Über {n} Aufrufe","social.views15":"1,5 Millionen Aufrufe","social.views11":"Über 1 Million Aufrufe","canales.flop.desc":"Animierte 3D-Reels, zwei davon mit über einer Million Aufrufen","svc1.tools":"HTML, CSS, JavaScript, Claude, SEO, GEO und AEO","svc2.tools":"Dreh, Schnitt, Color Grading und Postproduktion","svc3.tools":"Reels, Thumbnails, Logos und Posts","svc4.tools":"Strategie, Veröffentlichung und Optimierung",
   "intro.skip":"Zum Überspringen klicken",
   "nav.web":"Websites","nav.video":"Musikvideos","nav.social":"Content","nav.canales":"Kanäle","nav.contacto":"Kontakt",
   "hero.eyebrow":"Kevin Almeida, Castellón","hero.h1_line1":"Hallo, ich bin Kevin.","hero.h1_line2":"Ich gestalte, entwickle und schneide.",
@@ -181,7 +181,7 @@ const translations={
   "web.label":"Videospur 1","web.h2":"Websites","web.desc":"Entwicklung von Grund auf, Optimierung und Projekte, die funktionieren.",
   "web.clip":"Clip","web.cta":"Website besuchen ↗",
   "web.sampayo.desc":"Von Grund auf entwickelt, mit SEO, GEO und AEO","web.cultiva.desc":"Optimierung von Website und Onlineshop","web.demo.desc":"Funktionsfähige Demo, von Grund auf entwickelt",
-  "video.label":"Videospur 2","video.h2":"Musikvideos","video.desc":"Mehr als 10 Musikvideos. Dreh, Schnitt, Color Grading und Postproduktion.",
+  "video.label":"Videospur 2","video.h2":"Musikvideos","video.desc":"Mehr als 25 Musikvideos. Dreh, Schnitt, Color Grading und Postproduktion.",
   "video.source":"Quelle","video.local":"Eigenproduktion","video.play":"Abspielen","video.yt":"Auf YouTube ansehen ↗",
   "video.retrato.title":"Porträt","video.concierto.title":"Konzert-Recap",
   "social.label":"Videospur 3","social.h2":"Content","social.desc":"Dreh, Schnitt und Content-Planung für Instagram.",

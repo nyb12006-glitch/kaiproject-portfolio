@@ -116,13 +116,15 @@ function setWeb(i){
  $("webName").textContent=b.dataset.name;$("webHost").textContent=b.dataset.host;
  const d=$("webDesc");d.dataset.i18n=b.dataset.desc;d.textContent=t(b.dataset.desc);
  $("webLink").href=b.dataset.href;
- webScreen.scrollTop=0;
+ webScreen.scrollTop=0;webScreen.classList.remove("is-scrolled");
  if(shotColors[i])webAmb.style.setProperty("--amb",shotColors[i]);
  if(!reduced){webScreen.classList.remove("is-cutting");void webScreen.offsetWidth;webScreen.classList.add("is-cutting");}
 }
 webThumbs.forEach((b,k)=>b.addEventListener("click",()=>setWeb(k)));
 // las capturas grandes se piden cuando la sección está cerca, no al abrir la página
 new IntersectionObserver(([e],o)=>{if(e.isIntersecting){shots.forEach(s=>{s.loading="eager";});o.disconnect();}},{rootMargin:"600px"}).observe(webScreen);
+// móvil: el aviso «Desliza» se va en cuanto la persona recorre la web
+webScreen.addEventListener("scroll",()=>{if(webScreen.scrollTop>20)webScreen.classList.add("is-scrolled");},{passive:true});
 
 /* ---------- 02 videoclips: miniaturas y monitor de origen ---------- */
 const srcScreen=$("srcScreen"),srcPoster=$("srcPoster"),srcVideo=$("srcVideo"),srcPlay=$("srcPlay"),srcYt=$("srcYt"),srcAmb=$("srcAmb");
@@ -200,6 +202,8 @@ if(mcVideo){
   mcVideo.src=a.dataset.full;mcVideo.loop=false;mcVideo.muted=false;mcVideo.controls=true;mcVideo.play().catch(()=>{});
   mcSound.hidden=true;
  });
+ // tocar el vídeo en la vista previa hace lo mismo que el icono de sonido
+ mcVideo.addEventListener("click",()=>{if(!mcVideo.controls&&!mcSound.hidden)mcSound.click();});
  mcVideo.addEventListener("play",()=>{if(!mcVideo.muted)soloAudio(mcVideo);});
  new IntersectionObserver(([e])=>{
   mcVisible=e.isIntersecting;
